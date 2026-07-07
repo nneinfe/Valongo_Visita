@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visita de Estudo - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">Visita de Estudo</div>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#galeria" class="nav-link">Galeria</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>A Nossa Visita de Estudo</h1>
+            <p>Um registo multimédia dos momentos, espaços e aprendizagens recolhidos</p>
+            <a href="#galeria" class="btn btn-primary">Ver Galeria</a>
+        </div>
+    </section>
+
+    <!-- Seção de Destaques -->
+    <section class="highlights">
+        <div class="container">
+            <h2>Destaques da Visita</h2>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">📸</div>
+                    <h3>Momentos Capturados</h3>
+                    <p>Fotografias que contam histórias de aprendizagem e diversão</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">🌍</div>
+                    <h3>Novos Lugares</h3>
+                    <p>Exploração de espaços e contextos educativos únicos</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">🎓</div>
+                    <h3>Aprendizagens</h3>
+                    <p>Conhecimento adquirido através da experiência prática</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">👥</div>
+                    <h3>Convivência</h3>
+                    <p>Momentos de ligação entre alunos e professores</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Galeria -->
+    <section id="galeria" class="galeria">
+        <div class="container">
+            <h2>Galeria</h2>
+            <div class="galeria-filtro">
+                <button class="filtro-btn active" data-filtro="todos">Todos</button>
+                <button class="filtro-btn" data-filtro="exteriores">Exteriores</button>
+                <button class="filtro-btn" data-filtro="interiores">Interiores</button>
+                <button class="filtro-btn" data-filtro="grupo">Grupo</button>
+            </div>
+            <div class="galeria-grid" id="galeriaGrid"></div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <h2>Sobre Esta Visita</h2>
+                <p>Esta visita de estudo representa um momento importante na vida académica dos nossos alunos. Durante este percurso, tivemos a oportunidade de:</p>
+                <ul class="sobre-lista">
+                    <li>Aprofundar conhecimentos teóricos em contexto real</li>
+                    <li>Estabelecer conexões significativas com o património educativo</li>
+                    <li>Fortalecer o espírito de equipa e camaradagem</li>
+                    <li>Documentar experiências memoráveis através de múltiplos formatos</li>
+                    <li>Refletir sobre aprendizagens adquiridas</li>
+                </ul>
+                <p>Agradecemos a toda a comunidade escolar pela colaboração e apoio nesta iniciativa educativa.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2>Contacto</h2>
+            <form class="form" id="contactoForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Nome" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Mensagem" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Visita de Estudo. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
